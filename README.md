@@ -1,7 +1,7 @@
 <p align="center">
   <img
     src="docs/assets/socforge-banner.jpg"
-    alt="SOCForge - Open Source Security Operations Platform"
+    alt="Evidence-Driven SOC Platform - Open Source Security Operations Platform"
     width="100%"
   />
 </p>
@@ -23,11 +23,11 @@
 
 ---
 
-## 1. What is SOCForge?
+## 1. What is Evidence-Driven SOC Platform?
 
-SOCForge is a vendor-neutral security operations engineering platform that transforms security telemetry into **authoritative evidence graphs**, **investigation findings**, **validated detection rules (Sigma, SPL, KQL)**, and **human-gated response decisions**.
+Evidence-Driven SOC Platform is a vendor-neutral security operations engineering platform that transforms security telemetry into **authoritative evidence graphs**, **investigation findings**, **validated detection rules (Sigma, SPL, KQL)**, and **human-gated response decisions**.
 
-Traditional security operations platforms act as passive alert viewers or unindexed log searchers. SOCForge closes the operational gap between triage, investigation, and detection engineering:
+Traditional security operations platforms act as passive alert viewers or unindexed log searchers. Evidence-Driven SOC Platform closes the operational gap between triage, investigation, and detection engineering:
 
 ```mermaid
 flowchart TD
@@ -38,7 +38,7 @@ flowchart TD
         T4["Cloud Audit Logs"] --> N
     end
 
-    subgraph CoreEngine ["2. SOCForge Core Engine (FastAPI + Celery)"]
+    subgraph CoreEngine ["2. Evidence-Driven SOC Platform Core Engine (FastAPI + Celery)"]
         N --> EV["Authoritative Evidence Store\n(PostgreSQL: entities & entity_relationships)"]
         EV --> INV["Investigation Workspace\n& Interactive Graph Visualizer"]
         INV --> AI["Controlled AI Reasoning Engine\n(Sandboxed Typed Tools - No Shell)"]
@@ -71,7 +71,7 @@ flowchart TD
 ### Component & Dataflow Overview
 The architecture is structured around strict separation of concerns, non-root isolated containers, an authoritative relational evidence store, and approval-gated containment workflows.
 
-![SOCForge Architecture Diagram](docs/assets/socforge-architecture-diagram.png)
+![Evidence-Driven SOC Platform Architecture Diagram](docs/assets/socforge-architecture-diagram.png)
 
 ### High-Level Service Interaction
 ```mermaid
@@ -91,7 +91,7 @@ flowchart LR
     style PG fill:#050505,stroke:#a855f7,color:#fff
 ```
 
-![SOCForge Component Interaction Flow](docs/assets/socforge-architecture-flow.png)
+![Evidence-Driven SOC Platform Component Interaction Flow](docs/assets/socforge-architecture-flow.png)
 
 ### Repository Directory Layout
 ```
@@ -128,7 +128,7 @@ socforge/
 │   │   │   └── types/           # TypeScript contracts
 │   │   └── package.json
 │   │
-│   └── cli/                     # SOCForge Terminal CLI (Typer & Rich)
+│   └── cli/                     # Evidence-Driven SOC Platform Terminal CLI (Typer & Rich)
 │
 ├── workers/                     # Celery background workers
 ├── detections/                  # Sigma, SPL, KQL detection rules & test cases
@@ -141,7 +141,7 @@ socforge/
 
 ## 3. Operational Evidence & Security Operations Workspaces
 
-All visual assets below represent empirical operational evidence captured directly from the live, production-configured SOCForge stack (PostgreSQL 16, Redis 7, Celery Worker, FastAPI REST backend, Next.js 14 console) running with active security telemetry and **True OLED Pitch-Black (`#000000`)** design system.
+All visual assets below represent empirical operational evidence captured directly from the live, production-configured Evidence-Driven SOC Platform stack (PostgreSQL 16, Redis 7, Celery Worker, FastAPI REST backend, Next.js 14 console) running with active security telemetry and **True OLED Pitch-Black (`#000000`)** design system.
 
 ### Operational Evidence Matrix
 
@@ -174,133 +174,133 @@ All visual assets below represent empirical operational evidence captured direct
 
 ### 3.1 Enterprise Launch Portal
 Executive launchpad providing direct single-click access to all core SOC studios, real-time container health diagnostics, and native client setup guides.
-![SOCForge Launch Portal](docs/assets/socforge_landing.png)
+![Evidence-Driven SOC Platform Launch Portal](docs/assets/socforge_landing.png)
 
 ---
 
 ### 3.2 Cyber Threat Intelligence & Telemetry Dashboard
 Real-time CTI dashboard with Persona Profile switcher (Full SecOps Matrix, Threat Hunter, Incident Commander, CISO Executive), D3 world threat visualizer, and CVE feeds.
-![SOCForge Dashboard Overview](docs/assets/socforge_dashboard.png)
+![Evidence-Driven SOC Platform Dashboard Overview](docs/assets/socforge_dashboard.png)
 
 ---
 
 ### 3.3 Security Alert Triage Queue
 Multi-tenant telemetry ingestion ledger with multi-level severity classification, MITRE ATT&CK technique mapping, and zero-pivot IOC hover threat enrichment.
-![SOCForge Alerts Ledger](docs/assets/socforge_alerts.png)
+![Evidence-Driven SOC Platform Alerts Ledger](docs/assets/socforge_alerts.png)
 
 ---
 
 ### 3.4 Evidence Graph & Investigation Studio
 Authoritative typed graph visualizer mapping directed entity relationships (`User` → `Host` → `Process` → `Domain`) with supporting event backing and dynamic findings ledger.
-![SOCForge Investigation Studio](docs/assets/socforge_investigations.png)
+![Evidence-Driven SOC Platform Investigation Studio](docs/assets/socforge_investigations.png)
 
 ---
 
 ### 3.5 Authoritative Attack Path Graph
 Detailed interactive attack path graph displaying lateral pivots, compromised process lineages (`mimikatz.exe` targeting `lsass.exe`), and quantitative risk scoring.
-![SOCForge Evidence Graph](docs/assets/socforge_graph.png)
+![Evidence-Driven SOC Platform Evidence Graph](docs/assets/socforge_graph.png)
 
 ---
 
 ### 3.6 Detection-as-Code & Multi-SIEM Transpiler
 End-to-end lifecycle management for Sigma rules with automated transpilation to Splunk SPL, Microsoft Sentinel KQL, Elastic EQL, and built-in AST & Query Cost Optimizer delivering up to 94% scan data reduction.
-![SOCForge Detection Studio](docs/assets/socforge_detections.png)
+![Evidence-Driven SOC Platform Detection Studio](docs/assets/socforge_detections.png)
 
 ---
 
 ### 3.7 Hypothesis Threat Hunting & Live Log Stream
 Adversarial hypothesis formulation studio with real-time log tailing, multi-query formulation (SPL/KQL/SQL), and one-click Sigma detection rule promotion.
-![SOCForge Threat Hunting Studio](docs/assets/socforge_hunts.png)
+![Evidence-Driven SOC Platform Threat Hunting Studio](docs/assets/socforge_hunts.png)
 
 ---
 
 ### 3.8 Incident Command Center & Live War Room
 8-stage incident response console with Four-Eyes containment gate, live responder bridge, and downloadable forensic dossier generation.
-![SOCForge Incident Command Center](docs/assets/socforge_incidents.png)
+![Evidence-Driven SOC Platform Incident Command Center](docs/assets/socforge_incidents.png)
 
 ---
 
 ### 3.9 Malware Forensics & In-Browser Disassembler
 Static binary dissector featuring interactive x86-64 assembly disassembly view (`sub rsp`, `lea rcx`, `call GetProcAddress`), Shannon entropy bar graphs (7.82/8.00), raw hex memory dump, and in-browser YARA compiler.
-![SOCForge Malware Forensics Studio](docs/assets/socforge_forensics.png)
+![Evidence-Driven SOC Platform Malware Forensics Studio](docs/assets/socforge_forensics.png)
 
 ---
 
 ### 3.10 Threat Actor Intelligence & Diamond Model Hub
 Adversary tradecraft profiling (APT29, Volt Typhoon, LockBit 3.0), interactive SVG 4-vertex Diamond visualizer linking Adversary $\leftrightarrow$ Capability $\leftrightarrow$ Infrastructure $\leftrightarrow$ Victim, and automated STIX 2.1 JSON exporter.
-![SOCForge Threat Intel Hub](docs/assets/socforge_intel.png)
+![Evidence-Driven SOC Platform Threat Intel Hub](docs/assets/socforge_intel.png)
 
 ---
 
 ### 3.11 Dual-Gated Response & Containment Ledger
 Controlled incident mitigation console enforcing strict separation-of-duties approvals before executing host isolation or account disablement actions.
-![SOCForge Response Ledger](docs/assets/socforge_responses.png)
+![Evidence-Driven SOC Platform Response Ledger](docs/assets/socforge_responses.png)
 
 ---
 
 ### 3.12 SOAR Automation & Visual Node Playbook Canvas
 Interactive visual node canvas with glowing SVG animated data wires, automated conditional branching, and live dry-run execution engine simulating Celery worker actions.
-![SOCForge SOAR Playbooks](docs/assets/socforge_playbooks.png)
+![Evidence-Driven SOC Platform SOAR Playbooks](docs/assets/socforge_playbooks.png)
 
 ---
 
 ### 3.13 Cyber Deception & Active Honeypot Studio
 Active deception defense studio deploying armed canary traps (Honey SPNs for Kerberoasting, Cowrie SSH honeypots, Canary AWS keys), live streaming attacker keystrokes in a sandbox terminal, and automated IP ban triggers.
-![SOCForge Cyber Deception](docs/assets/socforge_deception.png)
+![Evidence-Driven SOC Platform Cyber Deception](docs/assets/socforge_deception.png)
 
 ---
 
 ### 3.14 Atomic Red Team & Adversary Emulation Studio
 Controlled telemetry generation console executing MITRE ATT&CK adversary technique simulations and measuring detection coverage efficacy in real time.
-![SOCForge Adversary Emulation Studio](docs/assets/socforge_simulation.png)
+![Evidence-Driven SOC Platform Adversary Emulation Studio](docs/assets/socforge_simulation.png)
 
 ---
 
 ### 3.15 Entity Threat Profiling & User Behavior Analytics (UBA)
 Entity risk indexing and behavioral anomaly analysis across domain users, service accounts, and enterprise endpoints with lateral movement timelines.
-![SOCForge Entity Profiling](docs/assets/socforge_entities.png)
+![Evidence-Driven SOC Platform Entity Profiling](docs/assets/socforge_entities.png)
 
 ---
 
 ### 3.16 Telemetry Pipeline & Fleet Health Matrix
 High-throughput telemetry ingestion monitoring tracking EPS velocity, Kafka/Redis broker queues, worker thread health, and active Wazuh/Sysmon forwarders.
-![SOCForge Fleet Health Matrix](docs/assets/socforge_operations.png)
+![Evidence-Driven SOC Platform Fleet Health Matrix](docs/assets/socforge_operations.png)
 
 ---
 
 ### 3.17 Security Connectors & Integrations Hub
 Vendor-neutral telemetry adapters connecting external SIEM and EDR platforms (Wazuh, Splunk, Microsoft Sentinel) with live connectivity diagnostics and AES-256 vault encryption.
-![SOCForge Integrations Hub](docs/assets/socforge_integrations.png)
+![Evidence-Driven SOC Platform Integrations Hub](docs/assets/socforge_integrations.png)
 
 ---
 
 ### 3.18 Analytics & Enterprise MITRE ATT&CK Matrix
 Adversary tactic heatmaps, operational SLA telemetry (MTTD 4.2m / MTTR 18.5m), and automated detection replay efficacy benchmarks.
-![SOCForge Analytics & ATT&CK Matrix](docs/assets/socforge_analytics.png)
+![Evidence-Driven SOC Platform Analytics & ATT&CK Matrix](docs/assets/socforge_analytics.png)
 
 ---
 
 ### 3.19 Immutable Cryptographic Audit Trail & Ingestion Ledger
 Tamper-evident SHA-256 forensic audit ledger tracking all operator logins, containment executions, rule modifications, and case status transitions.
-![SOCForge Audit Ledger](docs/assets/socforge_audit.png)
+![Evidence-Driven SOC Platform Audit Ledger](docs/assets/socforge_audit.png)
 
 ---
 
 ### 3.20 Standalone Windows Desktop Operations Suite
 Native executable support (`SOCForge-Operations.exe` and `SOCForge-Window.exe`) providing a dedicated desktop analyst experience with local health probes.
-![SOCForge Desktop Guide](docs/assets/socforge_desktop.png)
+![Evidence-Driven SOC Platform Desktop Guide](docs/assets/socforge_desktop.png)
 
 ---
 
 ### 3.21 Real-Time SOC Operations Wallboard
 High-density tactical wallboard designed for continuous SOC operations center monitoring with real-time incident counters and active mitigation telemetry.
-![SOCForge Wallboard](docs/assets/socforge_wallboard.png)
+![Evidence-Driven SOC Platform Wallboard](docs/assets/socforge_wallboard.png)
 
 ---
 
 ### 3.22 Enterprise SOC Command Hub
 5-tier executive and tactical command console with live telemetry synchronization, auto-refresh countdown timer, custom date range picker, multi-framework compliance scoring (CIS v8, NIST CSF 2.0, ISO 27001, PCI-DSS v4.0), bulk SOAR playbook execution, asset multi-select with quarantine and vulnerability rescan, 4-format export center (JSON, PDF, CSV Vulns, CSV Assets), interactive MITRE ATT&CK technique heatmap, and SVG spline alert trend charts.
-![SOCForge SOC Command Hub](docs/assets/socforge_soc_hub.png)
+![Evidence-Driven SOC Platform SOC Command Hub](docs/assets/socforge_soc_hub.png)
 
 ---
 
@@ -359,8 +359,8 @@ To ensure complete transparency and technical credibility, platform capabilities
 ## 5. Quick Start (One Command)
 
 ```bash
-git clone https://github.com/sandeepmothukuri/socforge.git
-cd socforge
+git clone https://github.com/sandeepmothukuri/evidence-driven-soc-platform.git
+cd evidence-driven-soc-platform
 cp .env.example .env
 docker compose up -d
 ```
@@ -381,7 +381,7 @@ Experience the complete end-to-end investigation and detection workflow immediat
 # Seed demo database
 docker compose exec api python -m socforge.seed
 
-# Run end-to-end demo workflow via the SOCForge CLI
+# Run end-to-end demo workflow via the Evidence-Driven SOC Platform CLI
 socforge demo
 ```
 
