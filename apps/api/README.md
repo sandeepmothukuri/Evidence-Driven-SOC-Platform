@@ -2,10 +2,10 @@
 
 > **Evidence-Driven Security Operations for Investigation, Threat Hunting, and Detection Engineering**
 
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](../../LICENSE)
 [![Python: 3.12](https://img.shields.io/badge/Python-3.12-brightgreen.svg)](https://www.python.org/)
 [![Next.js: 14](https://img.shields.io/badge/Next.js-14-black.svg)](https://nextjs.org/)
-[![Docker Compose](https://img.shields.io/badge/Deploy-Docker_Compose-blue.svg)](docker-compose.yml)
+[![Docker Compose](https://img.shields.io/badge/Deploy-Docker_Compose-blue.svg)](../../docker-compose.yml)
 
 **Author**: [Sandeep Mothukuri](https://github.com/sandeepmothukuri)  
 **Website**: [https://cybertechnology.in](https://cybertechnology.in)
@@ -83,10 +83,10 @@ This loads:
 
 ## 5. Security & Threat Model
 
-See [docs/security/threat-model.md](docs/security/threat-model.md) for full threat boundaries, prompt injection mitigations, and RBAC implementation details.
+See [docs/security/threat-model.md](../../docs/security/threat-model.md) for full threat boundaries, prompt injection mitigations, and RBAC implementation details.
 
 ---
 
 ## 6. License
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for details.
+Licensed under the Apache License, Version 2.0. See [LICENSE](../../LICENSE) for details.
